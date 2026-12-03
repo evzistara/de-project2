@@ -5,6 +5,7 @@
 *.db
 
 # 📊 Raw data
+/data/
 /data/raw/
 /data/tmp/
 /data/intermediate/
