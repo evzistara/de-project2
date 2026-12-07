@@ -9,6 +9,7 @@
 /data/tmp/
 /data/intermediate/
 /exports/
+/data/
 
 # 🔐 Secrets
 .env
